@@ -1,0 +1,11 @@
+bin/
+obj/
+runs/
+.vs/
+*.user
+*.suo
+*.log
+*.sav
+capture.etl
+capture.dump.csv
+Deploy/
