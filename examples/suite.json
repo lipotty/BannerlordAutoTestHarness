@@ -1,0 +1,26 @@
+﻿{
+  "scenarios": [
+    {
+      "name": "smoke",
+      "tag": "smoke",
+      "overrides": {
+        "Select": "Let's fight!",
+        "Confirm": "Send troops",
+        "TrimTo": "0",
+        "TroopGuard": "0"
+      },
+      "asserts": ["gold=>=100000", "party=>=1"]
+    },
+    {
+      "name": "small-party",
+      "tag": "small-party",
+      "overrides": {
+        "Select": "Let's fight!",
+        "Confirm": "Send troops",
+        "TrimTo": "5",
+        "TroopGuard": "0"
+      },
+      "asserts": ["gold=>=100000"]
+    }
+  ]
+}
